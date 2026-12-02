@@ -1,0 +1,2 @@
+# Same line endings everywhere, so Windows and Linux agents produce identical files.
+* text=auto eol=lf
