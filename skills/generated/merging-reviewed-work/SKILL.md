@@ -8,7 +8,7 @@ description: Use when putting finished task branches on main, usually in the mor
 Only the manager does this. Goal: `main` gets one clean commit per finished task, with its ledger line.
 
 1. List the `claude/T*` branches in each project repo the run can reach. Skip Team-Stephen: Stephen merges framework changes himself.
-2. A branch is ready only if its task is Done in `queue.md` and the run file shows a passing review. If the review was "self", review the branch now as the reviewer (`personas/reviewer.md`): you didn't write it, so you're fresh. Go on only if it passes. Skip anything else, and say why in the report.
+2. A branch is ready only if its task is Done in `queue.md` and its run file (the dev shift's, or a `-chat.md` file since the last morning run) shows a passing review. If the review was "self", review the branch now as the reviewer (`personas/reviewer.md`): you didn't write it, so you're fresh. Go on only if it passes. Skip anything else, and say why in the report.
 3. For each ready branch, oldest task first:
    - `git checkout main && git pull`, then `git merge --squash claude/T<n>`.
    - Run the project's checks. If any fails, `git reset --hard origin/main`, leave the branch, and ask a question (`skills/generated/asking-questions/`).

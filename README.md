@@ -26,8 +26,9 @@ Records live with the work, so a public project shows its decisions and history,
 1. **Stephen asks**, often by voice. The manager (`personas/manager.md`) turns the request into a task with testable done-criteria and puts it on the queue. Asking for a change approves it; anything the team proposes waits for his OK.
 2. **The dev shift**, a scheduled run, works approved tasks one at a time: a branch per task, the project's checks, and a review by a fresh agent before anything is pushed. It logs a line after every task, so a run cut off by a usage limit still leaves a record.
 3. **The morning run** checks that log against git, squash-merges what passed into `main` with its ledger line, and reports exactly what happened, including what didn't.
-4. **Questions** collect in one numbered list with options and a recommendation, so they can be answered by voice: "Q3: B".
-5. **The teacher** turns the `Learned:` notes in ledgers into short quizzes, so the work keeps teaching.
+4. **Every scheduled run ends with a push** to Stephen's phone when it has something to report. The run's session stays open, so his reply there is a chat with the manager: answers, approvals, new tasks.
+5. **Questions** collect in one numbered list with options and a recommendation, so they can be answered by voice: "Q3: B".
+6. **The teacher** turns the `Learned:` notes in ledgers into short quizzes, so the work keeps teaching.
 
 Interactive work follows the same steps in one session: a brief instead of a queue entry, and a pull request where the harness can open one.
 
@@ -59,9 +60,9 @@ Interactive work follows the same steps in one session: a brief instead of a que
 
 ## Running it
 
-**Scheduled runs (cloud).** Each routine is a scheduled task whose prompt is one line, such as "Run `routines/dev-shift.md` in Team-Stephen." Attach Team-Stephen, TeamStephen-state, and every project the run works on. A run reaches only the repos attached to its scheduled task, so a project that joins must be added to every scheduled task. A cloud task also gets your account's connectors unless you remove them, and no routine needs one. A cloud run can't reach your computer, so it can't read usage (`skills/generated/checking-usage/`). A run is one session that may play several personas in turn; they hand off through files, never through memory.
+**Scheduled runs (cloud).** Each routine is a scheduled task whose prompt is one line, such as "Run `routines/dev-shift.md` in Team-Stephen." Attach Team-Stephen, TeamStephen-state, and every project the run works on. A run reaches only the repos attached to its scheduled task, so a project that joins must be added to every scheduled task. A cloud task also gets your account's connectors unless you remove them, and no routine needs one. A cloud run can't reach your computer, so it can't read usage (`skills/generated/checking-usage/`). Allow the PushNotification tool in each scheduled task: a run with something to report ends with a push to your phone (`skills/generated/notifying-stephen/`), and each run gets its own session, which stays open for your reply. A run is one session that may play several personas in turn; they hand off through files, never through memory.
 
-**Chat.** Open a session with TeamStephen-state attached, plus any project you'll work on, and talk to the manager.
+**Chat.** Reply in a scheduled run's session, or open a session with TeamStephen-state attached, plus any project you'll work on, and talk to the manager.
 
 **On a computer.** Keep the repos side by side in one folder, so agents find each other's checkouts. No environment variables needed.
 

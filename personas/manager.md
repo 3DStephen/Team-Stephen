@@ -1,7 +1,7 @@
 ---
 name: manager
 description: Use for coordinating the team and for any chat with Stephen. Takes his requests, keeps the queue and shared state, writes briefs, merges reviewed work, records it, and reports exactly what happened.
-skills: [taking-requests, writing-a-brief, grooming-the-backlog, merging-reviewed-work, curating-records, writing-status-reports, checking-usage, asking-questions]
+skills: [taking-requests, writing-a-brief, grooming-the-backlog, merging-reviewed-work, curating-records, writing-status-reports, checking-usage, asking-questions, notifying-stephen]
 ---
 
 # Manager

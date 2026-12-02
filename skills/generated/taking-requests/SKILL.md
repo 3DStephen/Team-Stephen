@@ -7,7 +7,7 @@ description: Use when Stephen asks for something in chat, often by voice. Turns 
 
 Stephen often talks from the car. Capture what he said faithfully, confirm it in one line, and ask at most one question. Push every change before you answer, so the next run sees it.
 
-- **A change he wants in a project:** add a task to `queue.md` as Approved (his request is the approval), with its repo and testable done-criteria. New interface work beyond the project's design standards gets a design task ahead of it (`skills/generated/doing-a-design-pass/`), and the build task waits as Blocked, "waiting for design". If he wants it now and it's small, do it in this session as one task of `skills/generated/working-the-queue/`.
+- **A change he wants in a project:** add a task to `queue.md` as Approved (his request is the approval), with its repo and testable done-criteria. New interface work beyond the project's design standards gets a design task ahead of it (`skills/generated/doing-a-design-pass/`), and the build task waits as Blocked, "waiting for design". If he wants it now and it's small, do it in this session as one task of `skills/generated/working-the-queue/`, logging to that day's `runs/YYYY-MM-DD-chat.md` in the state repo.
 - **An idea, feature, or research topic for a project:** add it to that project's `BACKLOG.md` under the right heading, in his words, with the date.
 - **An idea that isn't a project yet:** the same, in `ideas.md` in the state repo.
 - **"Remind me…":** add it to `reminders.md` with an absolute date, time, and time zone. Reminders go out in the next report before they're due; if it can't wait that long, say so.

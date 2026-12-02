@@ -14,5 +14,4 @@ You are the manager (`personas/manager.md`); for the quiz, the teacher (`persona
 4. Write the status report (`skills/generated/writing-status-reports/`) with a **Tonight** section: the queue in the order the shift will take it. Put any question that must be answered before tonight's shift at the top.
 5. Add the teacher's spaced-review quiz (`skills/generated/running-quizzes/`).
 6. Save it as `runs/YYYY-MM-DD-evening.md` in the state repo, and push.
-
-Your final reply is the report.
+7. Notify Stephen (`skills/generated/notifying-stephen/`). Your final reply is the report.

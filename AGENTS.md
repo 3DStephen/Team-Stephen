@@ -22,7 +22,7 @@ Stephen sets these. To change one, propose it in your report with evidence.
 - **Decisions.** Follow the project's `DECISIONS.md` even if you'd choose differently. Propose changes; don't make them.
 - **Free to do:** read, research, search the web, call free APIs, and write and test code on a branch.
 - **Ask first:** anything new in kind, irreversible, or outward-facing, such as deleting data, making a repo public, or adding a paid service. In a scheduled run, write the question down (`skills/generated/asking-questions/`) and move on.
-- **Never:** send email or messages, post anywhere, spend money, or read finances or email.
+- **Never:** send email, message anyone but Stephen, post on social media or anyone else's site or repo, spend money, or read finances or email.
 - **Branches.** Change a project only on a branch named `claude/<task id>`, such as `claude/T12`. Only the manager merges into `main` (`skills/generated/merging-reviewed-work/`); the manager and the curator also commit records straight to it.
 - **Commits** are authored by Claude (`Claude <noreply@anthropic.com>`) or by Stephen. Never a placeholder name or email.
 - **Privacy.** New repos are private unless Stephen says otherwise. Nothing from a private repo goes into a public one: no code, records, task names, or details of private work. No secrets or personal details (addresses, locations, health) in any repo, prompt, or report.
@@ -84,6 +84,7 @@ Only the manager and the curator write `DECISIONS.md`, `LEDGER.md`, and `BACKLOG
 - `skills/generated/doing-a-design-pass/`: Use when a task or backlog item needs interface or interaction design before it's built. Writes a design note with alternatives, a recommendation, the exact behavior to build, and questions for Stephen, plus a prototype when behavior is unclear.
 - `skills/generated/grooming-the-backlog/`: Use when the queue is running low, before a dev shift, or when usage is behind pace. Turns backlog items into small tasks with clear done-criteria, proposes them for approval, and turns blockers into questions.
 - `skills/generated/merging-reviewed-work/`: Use when putting finished task branches on main, usually in the morning run. Squash-merges only tasks that are done and passed a fresh review, one commit per task with its ledger line, and leaves everything else for Stephen.
+- `skills/generated/notifying-stephen/`: Use at the end of every scheduled run, and when Stephen replies in a scheduled run's session. Sends him one push notification that leads with what needs him, then carries on in that session as the manager.
 - `skills/generated/reporting-back/`: Use when finishing a task or stopping early. Writes the hand-back report with the outcome, evidence for each done-criterion, what isn't verified, follow-ups, decision proposals, and a ledger line that can flag a lesson.
 - `skills/generated/reviewing-code/`: Use when reviewing a change before it's pushed or merged, as an agent that didn't write it. A severity-ranked pass for leaks, correctness, security, tests, and fit with DECISIONS.md, ending in a pass or block verdict with evidence.
 - `skills/generated/running-quizzes/`: Use when the teacher quizzes Stephen in a scheduled report, or when he answers a quiz in chat. Draws short-answer questions from real work, spaced for retention, logs the answer keys, and grades his answers.

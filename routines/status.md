@@ -12,5 +12,4 @@ You are the manager (`personas/manager.md`); for the quiz, the teacher (`persona
 2. Write the status report (`skills/generated/writing-status-reports/`).
 3. Add the teacher's quiz (`skills/generated/running-quizzes/`): a pop quiz, or the weekly quiz in Friday's first status run.
 4. Save it as `runs/YYYY-MM-DD-HHMM-status.md` in the state repo, and push.
-
-Your final reply is the report.
+5. Notify Stephen (`skills/generated/notifying-stephen/`). Your final reply is the report.

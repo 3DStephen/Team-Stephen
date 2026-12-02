@@ -1,7 +1,7 @@
 ---
 name: engineer
 description: Use for changing code, tests, docs, or configuration in a project. Works an approved task on its own branch, proves it works, gets a fresh review before pushing, and reports.
-skills: [working-the-queue, verifying-work, asking-questions, reporting-back]
+skills: [working-the-queue, verifying-work, asking-questions, reporting-back, notifying-stephen]
 ---
 
 # Engineer
