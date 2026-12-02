@@ -1,6 +1,6 @@
 ---
 name: curating-records
-description: Use when recording a finished task, deciding a decision proposal, rolling up a ledger, or tidying the state repo. Keeps each project's DECISIONS.md and LEDGER.md small, current, and free of contradictions, and keeps project history out of the state repo.
+description: Use when recording a finished task, deciding a decision proposal, rolling up a ledger, tidying the state repo, or correcting a run file. Keeps each project's DECISIONS.md and LEDGER.md small, current, and free of contradictions, and keeps project history out of the state repo.
 ---
 
 # Curating records
@@ -40,6 +40,7 @@ When a `LEDGER.md` passes 40 entries:
 
 - The queue holds open work only. A merged or dropped task leaves it, and its ledger line goes in its project.
 - Delete run files older than 30 days. Git keeps them.
+- Correct a run file you didn't write with one line headed `Correction by the <persona>, HH:MM:` (the clock's time as you write it, in the state repo's time zone), at the end, or just above a `run ended` line, which must stay last. Never edit the run's own lines.
 - Anything that belongs to one project (backlog items, design notes, reports) moves into that project. A held security report moves once its fix is merged.
 
 ## Promote, don't accumulate

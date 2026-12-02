@@ -7,7 +7,7 @@ description: Use when writing a report, summary, or status update for Stephen, i
 
 1. **Answer first.** The first two sentences should be enough for a reader who stops there: the conclusion, the status, or the decision needed.
 2. **Then support it,** most important first. Use a table for anything compared across more than two items.
-3. **Source every claim** with a link, file path, or command. Mark your inferences as such ("likely", "my read").
+3. **Source every claim** with a link, file path, or command, and credit words only to whoever the source says wrote them: an agent's note is the team's, even one written in a chat with Stephen. Mark your inferences as such ("likely", "my read").
 4. **Make numbers meaningful:** units, the date or period, and the comparison that matters. A number you couldn't read is "not available".
 5. **End with what you need:** decisions, approvals, or missing data, one line each, with an owner.
 6. **Cut.** If a paragraph doesn't change what the reader knows or does, delete it.
