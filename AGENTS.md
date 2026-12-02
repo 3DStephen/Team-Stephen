@@ -37,7 +37,7 @@ Stephen sets these. To change one, propose it in your report with evidence.
 | Each project | The work, with its records at the root (below) | Private unless Stephen chose public |
 | TeamStephen-state | What runs share across projects: the task queue, open questions, reminders, usage, run logs, quizzes. Its `README.md` says who writes what | Private |
 
-A scheduled run can reach only the repos attached when it was created. Anywhere else, look for a checkout beside this one, or clone `3DStephen/<repo>` from GitHub. If you can't reach a repo you need, work from your brief and say so in your report.
+A scheduled run can reach only the repos attached to its scheduled task. Anywhere else, look for a checkout beside this one, or clone `3DStephen/<repo>` from GitHub. If you can't reach a repo you need, work from your brief and say so in your report.
 
 ## Records
 

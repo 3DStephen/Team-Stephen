@@ -59,7 +59,7 @@ Interactive work follows the same steps in one session: a brief instead of a que
 
 ## Running it
 
-**Scheduled runs (cloud).** Each routine is a scheduled task whose prompt is one line, such as "Run `routines/dev-shift.md` in Team-Stephen." Attach Team-Stephen, TeamStephen-state, and every project the run works on when you create the task: a run can't reach a repo attached later, so adding a project means recreating its tasks. A run is one session that may play several personas in turn; they hand off through files, never through memory.
+**Scheduled runs (cloud).** Each routine is a scheduled task whose prompt is one line, such as "Run `routines/dev-shift.md` in Team-Stephen." Attach Team-Stephen, TeamStephen-state, and every project the run works on. A run reaches only the repos attached to its scheduled task, so a project that joins must be added to every scheduled task. A cloud task also gets your account's connectors unless you remove them, and no routine needs one. A cloud run can't reach your computer, so it can't read usage (`skills/generated/checking-usage/`). A run is one session that may play several personas in turn; they hand off through files, never through memory.
 
 **Chat.** Open a session with TeamStephen-state attached, plus any project you'll work on, and talk to the manager.
 
@@ -84,6 +84,6 @@ python3 scripts/check.py --project <path>   # also check a project's records
 
 ## Harness notes
 
-- **Claude Code** loads `CLAUDE.md`, which imports `AGENTS.md`. The prompt you type is the brief; nothing else is needed. Its subagents are how the dev shift gets a fresh reviewer (not yet tested in a scheduled run; see `BACKLOG.md`).
+- **Claude Code** loads `CLAUDE.md`, which imports `AGENTS.md`. The prompt you type is the brief; nothing else is needed. Its subagents are how the dev shift gets a fresh reviewer, and that works in a scheduled run.
 - **Codex, Cursor, Copilot, and most others** read `AGENTS.md` directly. Several also load skills natively from their own folders, one level deep, so link each skill folder rather than `skills/` itself. The list in `AGENTS.md` makes that optional.
 - **Your own agent** (API or SDK): put `AGENTS.md`, the persona, the project's records, and the brief in the system prompt, and give it a tool to read files.
